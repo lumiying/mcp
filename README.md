@@ -88,6 +88,6 @@ LUMIYING_API_KEY=lm_live_... npx -y github:lumiying/mcp upload ./keyframe.png
 
 - **MCP (`/api/mcp`)** uses **OAuth 2.1** (sign in with your LumiYing account; revoke anytime from Account Settings). No API key is needed for MCP.
 - **REST API (`/api/v1/*`)** uses personal **API keys** (`Authorization: Bearer lm_live_...`).
-- Both MCP and the REST API are exclusively available to paid accounts (active subscription or purchased credit pack at `https://lumiying.com/pricing`).
+- Both MCP and the REST API are available on **Pro** and **Ultra** plans (as well as legacy paid accounts); Free and Lite accounts are not eligible (`https://lumiying.com/pricing`).
 - Uploading local media via `/api/v1/uploads` or `create_upload_url` requires a positive credit balance (`balance > 0`); unreferenced uploads auto-expire after 7 days.
 - Failed generations refund credits automatically.

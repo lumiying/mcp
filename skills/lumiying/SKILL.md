@@ -16,7 +16,7 @@ Prefer the connected LumiYing Remote MCP server (`https://lumiying.com/api/mcp`,
 - REST API docs (OpenAPI 3.1): `https://lumiying.com/api/docs`
 - Manage API keys & connected MCP apps: `https://lumiying.com/account?tab=api-keys`
 
-> Note: Both MCP and the REST API are exclusively available to paid accounts (active subscription or purchased credit pack). If a call returns `402 PAYMENT_REQUIRED`, inform the user to upgrade or buy a credit pack at `https://lumiying.com/pricing`.
+> Note: Both MCP and the REST API are available on Pro and Ultra plans (as well as legacy paid accounts); Free and Lite accounts are not eligible. If a call returns `402 PAYMENT_REQUIRED`, inform the user to upgrade or buy a credit pack at `https://lumiying.com/pricing`.
 
 ## Recommended Workflow
 
