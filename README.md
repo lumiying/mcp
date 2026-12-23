@@ -1,6 +1,6 @@
 # LumiYing MCP Server & Agent Skill
 
-Connect AI assistants and coding agents (**Claude**, **ChatGPT**, **Codex**, **Claude Code**, **Cursor**, **OpenClaw**) directly to **LumiYing** to generate AI videos and images across **31 leading video & image models** (**Seedance 2.6**, **Kling 4.5 Preview**, **Wan 3.0**, **HappyWan**, **MAGI-2**, **Nano Banana 3**, **Seedream 5.5**, **GPT Image 2.6**, **Midjourney**, and more) under your existing LumiYing plan.
+Connect AI assistants and coding agents (**Claude**, **ChatGPT**, **Codex**, **Claude Code**, **Cursor**, **OpenClaw**) directly to **LumiYing** to generate AI videos and images across **30+ leading video & image models** (**Seedance 2.6**, **Kling 4.5 Preview**, **Wan 3.0**, **HappyWan**, **MAGI-2**, **Nano Banana 3**, **Seedream 5.5**, **GPT Image 2.6**, **Midjourney**, and more) under your existing LumiYing plan.
 
 - Website: https://lumiying.com
 - MCP Setup Docs: https://lumiying.com/mcp
@@ -60,7 +60,7 @@ url = "https://lumiying.com/api/mcp"
 ## 2. Install the Companion Agent Skill
 
 ```bash
-npx skills add lumiying/lumiying-mcp
+npx skills add lumiying/mcp
 ```
 
 The skill lives at [`skills/lumiying/SKILL.md`](./skills/lumiying/SKILL.md) and teaches agents model selection, first-frame-to-video pipelines, local media uploading, and clean async polling.
@@ -70,7 +70,7 @@ The skill lives at [`skills/lumiying/SKILL.md`](./skills/lumiying/SKILL.md) and 
 When using the REST API (`/api/v1/*`) from scripts with an API key, upload any local image, video, or audio file to `https://cdn.lumiying.com` in one command:
 
 ```bash
-LUMIYING_API_KEY=lm_live_... npx -y github:lumiying/lumiying-mcp upload ./keyframe.png
+LUMIYING_API_KEY=lm_live_... npx -y github:lumiying/mcp upload ./keyframe.png
 ```
 
 ## Available MCP Tools

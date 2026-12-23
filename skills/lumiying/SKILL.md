@@ -34,7 +34,7 @@ Prefer the connected LumiYing Remote MCP server (`https://lumiying.com/api/mcp`,
 3. **Upload local files before passing media URLs**:
    - All media inputs (`startImageUrl`, `endImageUrl`, `videoUrl`, `referenceImages`, `referenceVideos`, `referenceAudios`) MUST be hosted on `https://cdn.lumiying.com`.
    - Over MCP: call `create_upload_url` (passing required `contentType` and exact `sizeBytes`), `PUT` the exact bytes to the returned `uploadUrl`, then pass `publicUrl`.
-   - Over REST API: run `npx -y github:lumiying/lumiying-mcp upload <file>` or call `POST /api/v1/uploads`. Uploads require a positive credit balance and unreferenced uploads auto-expire after 7 days.
+   - Over REST API: run `npx -y github:lumiying/mcp upload <file>` or call `POST /api/v1/uploads`. Uploads require a positive credit balance and unreferenced uploads auto-expire after 7 days.
    - Outputs from previous LumiYing generations are already on `https://cdn.lumiying.com` and can be chained directly without re-uploading.
 4. **Submit asynchronously and poll cleanly**:
    - Images: poll `get_generation` (`GET /api/v1/generations/{id}`) every **5 seconds**.
