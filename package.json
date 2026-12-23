@@ -1,0 +1,36 @@
+{
+  "name": "@lumiying/mcp",
+  "version": "1.0.0",
+  "description": "LumiYing MCP server bridge, local media uploader CLI, and Agent Skill for AI video & image generation (Seedance 2.6, Kling 4.5 Preview, Wan 3.0, HappyWan, MAGI-2, Nano Banana 3, GPT Image 2.6).",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://lumiying.com/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lumiying/lumiying-mcp"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "agent-skill",
+    "ai-video",
+    "ai-image",
+    "seedance",
+    "kling",
+    "wan",
+    "nano-banana",
+    "gpt-image",
+    "lumiying"
+  ],
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "bin": {
+    "lumiying-mcp": "./bin/lumiying-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "skills/",
+    "README.md"
+  ]
+}
