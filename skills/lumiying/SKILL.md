@@ -5,18 +5,18 @@ description: Generate AI images and videos with LumiYing (Seedance 2.6, Kling 4.
 
 # LumiYing AI Video & Image Generation Skill
 
-Use LumiYing to generate images and videos across leading models under one credit balance.
+Use [LumiYing](https://lumiying.com) ([LumiYing AI Video Generator](https://lumiying.com/tools/ai-video-generator) & [AI Image Generator](https://lumiying.com/tools/ai-image-generator)) to generate images and videos across 30+ leading models under one credit balance.
 
 ## Connection & Auth
 
-Prefer the connected LumiYing Remote MCP server (`https://lumiying.com/api/mcp`, authenticated via **OAuth 2.1** with your LumiYing account — no API key required) whenever MCP tools are available. If MCP is not configured in the current environment, fall back to direct REST API calls against `https://lumiying.com/api/v1` using `$LUMIYING_API_KEY`:
+Prefer the connected [LumiYing MCP](https://lumiying.com/mcp) remote server (`https://lumiying.com/api/mcp`, authenticated via **OAuth 2.1** with your LumiYing account — no API key required) whenever MCP tools are available. If MCP is not configured in the current environment, fall back to direct [LumiYing REST API](https://lumiying.com/api) calls against `https://lumiying.com/api/v1` using `$LUMIYING_API_KEY`:
 
-- Remote MCP endpoint: `https://lumiying.com/api/mcp` (OAuth 2.1 sign-in, no API key needed)
-- REST API base: `https://lumiying.com/api/v1` (`Authorization: Bearer $LUMIYING_API_KEY`)
-- REST API docs (OpenAPI 3.1): `https://lumiying.com/api/docs`
-- Manage API keys & connected MCP apps: `https://lumiying.com/account?tab=api-keys`
+- **MCP Setup Guide**: [LumiYing MCP](https://lumiying.com/mcp) — remote endpoint `https://lumiying.com/api/mcp` (OAuth 2.1 sign-in, no API key needed)
+- **REST API Overview**: [LumiYing API](https://lumiying.com/api) — base URL `https://lumiying.com/api/v1` (`Authorization: Bearer $LUMIYING_API_KEY`)
+- **Interactive Reference**: [API Docs](https://lumiying.com/api/docs) (OpenAPI 3.1)
+- **Keys & Connections**: [Account Settings](https://lumiying.com/account?tab=api-keys)
 
-> Note: Both MCP and the REST API are available on Pro and Ultra plans (as well as legacy paid accounts); Free and Lite accounts are not eligible. If a call returns `402 PAYMENT_REQUIRED`, inform the user to upgrade or buy a credit pack at `https://lumiying.com/pricing`.
+> Note: Both MCP and the REST API are available on **Pro** and **Ultra** plans (as well as legacy paid accounts); Free and Lite accounts are not eligible. If a call returns `402 PAYMENT_REQUIRED`, direct the user to upgrade on [Pricing](https://lumiying.com/pricing).
 
 ## Recommended Workflow
 

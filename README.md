@@ -2,11 +2,12 @@
 
 Connect AI assistants and coding agents (**Claude**, **ChatGPT**, **Codex**, **Claude Code**, **Cursor**, **OpenClaw**) directly to **LumiYing** to generate AI videos and images across **30+ leading video & image models** (**Seedance 2.6**, **Kling 4.5 Preview**, **Wan 3.0**, **HappyWan**, **MAGI-2**, **Nano Banana 3**, **Seedream 5.5**, **GPT Image 2.6**, **Midjourney**, and more) under your existing LumiYing plan.
 
-- Website: https://lumiying.com
-- MCP Setup Docs: https://lumiying.com/mcp
-- REST API Overview: https://lumiying.com/api
-- Interactive OpenAPI Reference: https://lumiying.com/api/docs
-- Manage API Keys & Connected MCP Apps: https://lumiying.com/account?tab=api-keys
+- Website: [LumiYing](https://lumiying.com) · [LumiYing AI Video Generator](https://lumiying.com/tools/ai-video-generator)
+- MCP Setup Docs: [LumiYing MCP](https://lumiying.com/mcp)
+- REST API Overview: [LumiYing REST API](https://lumiying.com/api)
+- Interactive OpenAPI Reference: [API Docs](https://lumiying.com/api/docs)
+- Manage API Keys & Connected MCP Apps: [Account Settings](https://lumiying.com/account?tab=api-keys)
+- Plans & Credits: [Pricing](https://lumiying.com/pricing)
 
 ## 1. Remote Streamable HTTP MCP (OAuth 2.1 — No API Key Required)
 
@@ -88,6 +89,6 @@ LUMIYING_API_KEY=lm_live_... npx -y github:lumiying/mcp upload ./keyframe.png
 
 - **MCP (`/api/mcp`)** uses **OAuth 2.1** (sign in with your LumiYing account; revoke anytime from Account Settings). No API key is needed for MCP.
 - **REST API (`/api/v1/*`)** uses personal **API keys** (`Authorization: Bearer lm_live_...`).
-- Both MCP and the REST API are available on **Pro** and **Ultra** plans (as well as legacy paid accounts); Free and Lite accounts are not eligible (`https://lumiying.com/pricing`).
+- Both MCP and the REST API are available on **Pro** and **Ultra** plans (as well as legacy paid accounts); Free and Lite accounts are not eligible ([Pricing](https://lumiying.com/pricing)).
 - Uploading local media via `/api/v1/uploads` or `create_upload_url` requires a positive credit balance (`balance > 0`); unreferenced uploads auto-expire after 7 days.
 - Failed generations refund credits automatically.
