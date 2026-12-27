@@ -1,4 +1,6 @@
 # LumiYing MCP Server & Agent Skill
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lumiying-mcp-12d1898b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lumiying-mcp-12d1898b)
+
 
 Connect AI assistants and coding agents (**Claude**, **ChatGPT**, **Codex**, **Claude Code**, **Cursor**, **OpenClaw**) directly to **LumiYing** to generate AI videos and images across **30+ leading video & image models** (**Seedance 2.6**, **Kling 4.5 Preview**, **Wan 3.0**, **HappyWan**, **MAGI-2**, **Nano Banana 3**, **Seedream 5.5**, **GPT Image 2.6**, **Midjourney**, and more) under your existing LumiYing plan.
 
